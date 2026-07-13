@@ -131,3 +131,47 @@ nav a:hover {
   margin-top: 24px;
   font-size: 14px;
 }
+
+.como-pedir {
+  padding: 90px 10%;
+  background-color: var(--preto);
+}
+
+.como-pedir h2 {
+  max-width: 600px;
+  margin: 0;
+  color: white;
+  font-size: 38px;
+}
+
+.passos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin: 44px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.passos li {
+  padding-top: 20px;
+  border-top: 2px solid var(--laranja);
+}
+
+.passos span {
+  color: var(--laranja);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.passos h3 {
+  margin: 18px 0 10px;
+  color: white;
+  font-size: 18px;
+}
+
+.passos p {
+  margin: 0;
+  color: #d2d2d2;
+  font-size: 15px;
+}
