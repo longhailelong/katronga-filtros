@@ -10,7 +10,7 @@
 
 body {
   margin: 0;
-  padding: 80px 10%;
+  padding: 0;
   background-color: #fff7f2;
   color: var(--preto);
   font-family: Arial, sans-serif;
@@ -27,4 +27,67 @@ p {
   color: var(--cinza);
   font-size: 18px;
   line-height: 1.6;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 10%;
+  background-color: white;
+}
+
+.logo {
+  color: var(--preto);
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--laranja);
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: var(--preto);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--laranja);
+}
+
+.hero {
+  min-height: 520px;
+  padding: 110px 10%;
+  background-color: #fff7f2;
+}
+
+.etiqueta {
+  margin: 0 0 16px;
+  color: var(--laranja);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.botao {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 15px 22px;
+  border-radius: 5px;
+  background-color: var(--laranja);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.botao:hover {
+  background-color: #d95e1d;
 }
