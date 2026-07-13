@@ -175,3 +175,36 @@ nav a:hover {
   color: #d2d2d2;
   font-size: 15px;
 }
+
+.contactos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  padding: 90px 10%;
+  background-color: #fff7f2;
+}
+
+.contactos h2 {
+  max-width: 520px;
+  margin: 0 0 18px;
+  font-size: 38px;
+}
+
+.cartao-contacto {
+  padding: 38px;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.cartao-contacto h3 {
+  margin: 0 0 22px;
+  font-size: 21px;
+}
+
+.link-instagram {
+  display: block;
+  margin-top: 20px;
+  color: var(--preto);
+  font-weight: bold;
+}
