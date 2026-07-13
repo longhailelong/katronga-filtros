@@ -91,3 +91,43 @@ nav a:hover {
 .botao:hover {
   background-color: #d95e1d;
 }
+
+.produtos {
+  padding: 90px 10%;
+  background-color: white;
+}
+
+.produtos h2 {
+  max-width: 600px;
+  margin: 0;
+  font-size: 38px;
+}
+
+.grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 42px;
+}
+
+.cartao-produto {
+  padding: 28px 22px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.cartao-produto h3 {
+  margin: 0 0 12px;
+  color: var(--preto);
+  font-size: 18px;
+}
+
+.cartao-produto p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.nota {
+  margin-top: 24px;
+  font-size: 14px;
+}
