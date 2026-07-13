@@ -208,3 +208,45 @@ nav a:hover {
   color: var(--preto);
   font-weight: bold;
 }
+
+@media (max-width: 700px) {
+  .cabecalho {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px 6%;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .hero,
+  .produtos,
+  .como-pedir,
+  .contactos {
+    padding: 64px 6%;
+  }
+
+  .hero h1,
+  .produtos h2,
+  .como-pedir h2,
+  .contactos h2 {
+    font-size: 32px;
+  }
+
+  .grade-produtos,
+  .passos,
+  .contactos {
+    grid-template-columns: 1fr;
+  }
+
+  .contactos {
+    gap: 32px;
+  }
+
+  .cartao-contacto {
+    padding: 28px;
+  }
+}
